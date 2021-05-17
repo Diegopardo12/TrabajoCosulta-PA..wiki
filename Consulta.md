@@ -37,3 +37,8 @@ Comenzó a mostrar su aplicabilidad práctica cuando la industria del software c
 ## Conclusiones Actor Model.
 Akka se invento para crear aplicaciones pensadas para cubrir un ambiente de alta concurrencia y de procesos  distribuidos siguiendo el modelo de _Actor_. En estos casos los desarrolladores se comprometen en proyectos con alta complejidad con multitud de dificultades a afrontar: elevado número de actores, muchos tipos de mensajes, reutilización de código, etc… que requieren a _Akka_ evolucionar su api para poder ofrecer mejoras a la hora enfrentarse a ellas.
 
+### Bibliografia
+* Alonso, J. S. (2015, 26 octubre). Introducción a Akka para Java con ejemplos.Adictos al trabajo.https://www.adictosaltrabajo.com/2015/10/26/introduccion-a-akka-para-java-con-ejemplos/
+* Alvarez, F. (2019, 11 abril). Evolución del actor de Akka: hacia una computación distribuida más segura. BBVA NOTICIAS. https://www.bbva.com/es/evolucion-actor-akka-computacion-distribuida-mas-segura/
+* B. (2020, 6 mayo). Introduction to Akka Actors in Java. Baeldung. https://www.baeldung.com/akka-actors-java
+* Part 2: Creating the First Actor • Akka Documentation. (2017). AkkaDocumentation. https://doc.akka.io/docs/akka/2.5/guide/tutorial_2.html
